@@ -8,10 +8,9 @@
   "repository": "https://github.com/miranext/inferencehub-claude-plugin",
   "license": "MIT",
   "keywords": ["ai-api", "llm", "pricing", "price-comparison", "gpu", "cloud-gpu", "cost"],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://inferencehub.org/mcp-server",
   "supportUrl": "https://inferencehub.org/about",
   "privacyPolicyUrl": "https://inferencehub.org/privacy",
-  "termsOfServiceUrl": "https://inferencehub.org/data-terms",
-  "network": { "hosts": ["inferencehub.org"] }
+  "termsOfServiceUrl": "https://inferencehub.org/data-terms"
 }
