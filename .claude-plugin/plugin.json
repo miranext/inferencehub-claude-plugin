@@ -1,0 +1,17 @@
+{
+  "name": "inferencehub",
+  "displayName": "Inference Hub",
+  "version": "1.0.0",
+  "description": "Compare AI API and cloud GPU prices across providers, estimate what a job costs, and check what the models in your code cost elsewhere.",
+  "author": { "name": "Inference Hub", "email": "hello@inferencehub.org", "url": "https://inferencehub.org" },
+  "homepage": "https://inferencehub.org",
+  "repository": "https://github.com/miranext/inferencehub-claude-plugin",
+  "license": "MIT",
+  "keywords": ["ai-api", "llm", "pricing", "price-comparison", "gpu", "cloud-gpu", "cost"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://inferencehub.org/mcp-server",
+  "supportUrl": "https://inferencehub.org/about",
+  "privacyPolicyUrl": "https://inferencehub.org/privacy",
+  "termsOfServiceUrl": "https://inferencehub.org/data-terms",
+  "network": { "hosts": ["inferencehub.org"] }
+}

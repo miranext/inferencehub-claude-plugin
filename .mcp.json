@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "inferencehub": { "type": "http", "url": "https://inferencehub.org/mcp" }
+  }
+}
